@@ -8,6 +8,7 @@ Protótipo navegável de um sistema ERP para lojas de autopeças, feito com **HT
 - `index.html` – Tela de login (página inicial)
 - `painel.html` – Painel com as abas Painel, Vendas, Estoque, Clientes e Financeiro
 - `contato.html` – Contato, equipe e "Sobre o sistema"
+- `css/style.css` – Folha de estilos única, usada pelas três páginas
 
 ## Tecnologias
 HTML, CSS, Git, GitHub, GitHub Pages, VS Code (Live Server e Prettier), Figma e Canva.

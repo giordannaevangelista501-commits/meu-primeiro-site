@@ -12,8 +12,26 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <!-- A classe "pagina-login" pinta o fundo de azul e centraliza a caixa. -->
-  <body class="pagina-login">
+  <body>
+    <!-- ===== TOPO: logo e menu, como nas outras páginas ===== -->
+    <header class="topo">
+      <div class="topo-conteudo">
+        <a class="marca" href="index.html">
+          <span class="marca-simbolo">AP</span>
+          <span class="marca-texto">
+            <strong>AUTOPEÇAS</strong>
+            <small>GESTÃO INTEGRADA</small>
+          </span>
+        </a>
+        <!-- Menu principal. aria-current="page" marca a página atual. -->
+        <nav class="topo-links" aria-label="Menu principal">
+          <a href="index.html" aria-current="page">Entrar</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- A classe "pagina-login" pinta o fundo de azul e centraliza a caixa. -->
+    <div class="pagina-login">
     <main class="login-caixa">
       <img
         class="login-logo"
@@ -42,5 +60,6 @@
       </form>
       <a class="login-ajuda" href="contato.html">Esqueci minha senha</a>
     </main>
+    </div>
   </body>
 </html>

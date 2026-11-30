@@ -16,9 +16,6 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&amp;family=Orbitron:wght@700;800&amp;display=swap">
   <!-- Conecta este HTML à folha de estilos externa. -->
   <link rel="stylesheet" href="css/style.css">
-  <!-- NOVO: estilos das abas e da simulação. Fica DEPOIS do style.css
-       para poder complementar o que já existe, sem alterar aquele arquivo. -->
-  <link rel="stylesheet" href="css/abas.css">
 </head>
 <!-- Inicia o conteúdo visível no navegador. -->
 <body>
@@ -68,7 +65,7 @@
       <!-- Menu principal. MUDANÇA: os itens eram links (<a href="#vendas">) que
            rolavam a página até uma seção. Agora são <label for="t-...">: clicar
            marca o "radio" da aba correspondente e o CSS mostra só aquela aba.
-           A aba ativa é destacada pelo CSS (veja abas.css), por isso o
+           A aba ativa é destacada pelo CSS (veja o final do style.css), por isso o
            aria-current saiu daqui.
            Os ícones são desenhos em SVG escritos no próprio HTML. -->
       <nav class="menu" aria-label="Menu principal">
@@ -114,7 +111,7 @@
       </div>
 
       <!-- ===== BLOCO 1: INDICADORES =====
-           LEGENDA DAS CLASSES DE ESTADO (definidas em abas.css):
+           LEGENDA DAS CLASSES DE ESTADO (definidas no final do style.css):
              p0 / p1 = aparece ANTES / DEPOIS de cadastrar o produto
              c0 / c1 = aparece ANTES / DEPOIS de cadastrar o cliente
              v0 / v1 = aparece ANTES / DEPOIS de finalizar a venda
